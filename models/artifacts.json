@@ -1,0 +1,137 @@
+{
+  "optimal_k": 2,
+  "segment_names": {
+    "0": "Budget Learners",
+    "1": "Career Focused Professionals"
+  },
+  "cluster_stats": [
+    {
+      "Cluster": 0,
+      "Count": 2544,
+      "AvgSpending": 135.0325432389937,
+      "AvgEnrollments": 1.5357704402515724,
+      "AvgDiversity": 1.4799528301886793,
+      "AvgLearningDepth": 0.5312499213836478,
+      "AvgEnrollmentFreq": 0.9301551886792453,
+      "TopCategory": "Cybersecurity",
+      "TopLevel": "Advanced"
+    },
+    {
+      "Cluster": 1,
+      "Count": 456,
+      "AvgSpending": 1245.1769298245615,
+      "AvgEnrollments": 13.361842105263158,
+      "AvgDiversity": 8.699561403508772,
+      "AvgLearningDepth": 1.1784666666666668,
+      "AvgEnrollmentFreq": 1.3090048245614034,
+      "TopCategory": "Data Science",
+      "TopLevel": "Beginner"
+    }
+  ],
+  "k_metrics": [
+    {
+      "K": 2,
+      "Inertia": 32227.997558939787,
+      "Silhouette": 0.3226632157089951,
+      "DaviesBouldin": 1.1636134125069415,
+      "CalinskiHarabasz": 931.2146826605134
+    },
+    {
+      "K": 3,
+      "Inertia": 26067.293976978148,
+      "Silhouette": 0.24411226439538647,
+      "DaviesBouldin": 1.558967749675662,
+      "CalinskiHarabasz": 929.6093947419133
+    },
+    {
+      "K": 4,
+      "Inertia": 21700.72300468671,
+      "Silhouette": 0.28664105508530263,
+      "DaviesBouldin": 1.375478383948124,
+      "CalinskiHarabasz": 945.1432911142573
+    },
+    {
+      "K": 5,
+      "Inertia": 20429.659567736366,
+      "Silhouette": 0.24559208930944146,
+      "DaviesBouldin": 1.6655636006449215,
+      "CalinskiHarabasz": 799.2934901998501
+    },
+    {
+      "K": 6,
+      "Inertia": 19588.096201683722,
+      "Silhouette": 0.22609825220158944,
+      "DaviesBouldin": 1.8537773496230068,
+      "CalinskiHarabasz": 692.4103994376914
+    },
+    {
+      "K": 7,
+      "Inertia": 18592.810214710902,
+      "Silhouette": 0.23582257701718262,
+      "DaviesBouldin": 1.7955056801902298,
+      "CalinskiHarabasz": 634.3961941449968
+    },
+    {
+      "K": 8,
+      "Inertia": 17951.77100613452,
+      "Silhouette": 0.2185484959208145,
+      "DaviesBouldin": 1.8659717610305884,
+      "CalinskiHarabasz": 578.2604316400821
+    },
+    {
+      "K": 9,
+      "Inertia": 17363.247332078012,
+      "Silhouette": 0.1978271065673802,
+      "DaviesBouldin": 1.8725708126262934,
+      "CalinskiHarabasz": 535.6254666307452
+    },
+    {
+      "K": 10,
+      "Inertia": 16762.90771935788,
+      "Silhouette": 0.21235232699727252,
+      "DaviesBouldin": 1.7495329525080365,
+      "CalinskiHarabasz": 504.895963033
+    }
+  ],
+  "clustering_metrics": {
+    "silhouette": 0.3226632157089951,
+    "davies_bouldin": 1.1636134125069415,
+    "calinski_harabasz": 931.2146826605134
+  },
+  "recommendation_metrics": {
+    "Precision@10": 0.0543,
+    "Recall@10": 0.4326,
+    "Users Evaluated": 1380
+  },
+  "feature_names": [
+    "Age",
+    "TotalCoursesEnrolled",
+    "EnrollmentFrequency",
+    "AvgCoursesPerCategory",
+    "AvgCourseRatingEnrolled",
+    "AvgSpending",
+    "TotalSpending",
+    "DiversityScore",
+    "LearningDepthIndex",
+    "BeginnerRatio",
+    "IntermediateRatio",
+    "AdvancedRatio",
+    "Gender_Female",
+    "Gender_Male",
+    "PreferredCategory_Artificial Intelligence",
+    "PreferredCategory_Business",
+    "PreferredCategory_Cybersecurity",
+    "PreferredCategory_Data Science",
+    "PreferredCategory_Design",
+    "PreferredCategory_Digital Marketing",
+    "PreferredCategory_Finance",
+    "PreferredCategory_Machine Learning",
+    "PreferredCategory_Marketing",
+    "PreferredCategory_Programming",
+    "PreferredCategory_Project Management",
+    "PreferredCategory_Web Development",
+    "PreferredLevel_Advanced",
+    "PreferredLevel_Beginner",
+    "PreferredLevel_Intermediate"
+  ]
+}
